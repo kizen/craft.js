@@ -24053,11 +24053,11 @@ resolve@1.1.7:
   linkType: hard
 
 "ws@npm:^5.2.0":
-  version: 5.2.2
-  resolution: "ws@npm:5.2.2"
+  version: 5.2.8
+  resolution: "ws@npm:5.2.8"
   dependencies:
     async-limiter: ~1.0.0
-  checksum: 3da93525921e6098aa9b6a370745ef3de9bb3f00427ecbb4755b671fce4810eb21cc1c80847fb639635ac72f0bb08d49b83a4a74896daf2f79e864d8cead1e13
+  checksum: 86568961bac053afe53fdde3cb760044bfcbde6a57d96b2d9d1c42c3660ce7fa00318835340a87caca17da1816c71d0569c846cd6f18f1167bf65d7ef30136aa
   languageName: node
   linkType: hard
 

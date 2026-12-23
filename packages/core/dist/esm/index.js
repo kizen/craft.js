@@ -7,9 +7,9 @@ import {
   useEffectOnce as a,
   ERROR_TOP_LEVEL_ELEMENT_NO_ID as i,
   ROOT_NODE as d,
-  ERROR_INVALID_NODEID as s,
-  ERROR_DELETE_TOP_LEVEL_NODE as c,
-  ERROR_NOPARENT as u,
+  ERROR_DELETE_TOP_LEVEL_NODE as s,
+  ERROR_NOPARENT as c,
+  ERROR_INVALID_NODEID as u,
   DEPRECATED_ROOT_NODE as l,
   ERROR_NOT_IN_RESOLVER as f,
   ERROR_INVALID_NODE_ID as p,
@@ -465,17 +465,11 @@ var Oe = function (e) {
             ? { node: null, exists: !1 }
             : { node: t, exists: !!e[t.id] };
         });
-    return (
-      o.existOnly &&
-        W(
-          0 ===
-            a.filter(function (e) {
-              return !e.exists;
-            }).length,
-          s
-        ),
-      a
-    );
+    return o.existOnly
+      ? a.filter(function (e) {
+          return e.exists;
+        })
+      : a;
   },
   Ce = function (e, t) {
     var n = t.name || t.displayName,
@@ -1657,9 +1651,9 @@ var Me = function (e) {
                   );
               },
               r = function (t) {
-                W(t, u);
+                W(t, c);
                 var n = e.nodes[t];
-                return W(n, s), n;
+                return W(n, u), n;
               },
               a = function (t) {
                 var n = e.nodes[t],
@@ -1727,7 +1721,7 @@ var Me = function (e) {
                   e
                 ) {
                   var n = e.node;
-                  W(!t.node(n.id).isTopLevelNode(), c), a(n.id);
+                  W(!t.node(n.id).isTopLevelNode(), s), a(n.id);
                 });
               },
               deserialize: function (e) {
